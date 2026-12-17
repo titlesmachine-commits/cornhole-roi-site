@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light dark;
+  --ink: #14281c;
+  --paper: #f6f3ec;
+  --accent: #1f7a4d;
+  --muted: #4d5c53;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+header, main, footer {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 0;
+}
+
+header a {
+  color: var(--accent);
+  text-decoration: none;
+  margin-right: 1rem;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 0.25rem;
+}
+
+.lede, footer, .muted {
+  color: var(--muted);
+}
+
+main section {
+  margin: 1.5rem 0;
+}
+
+footer {
+  padding-bottom: 2rem;
+}
