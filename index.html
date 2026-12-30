@@ -3,44 +3,361 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cornhole ROI</title>
-  <meta name="description" content="Cornhole ROI is a local ledger for bags, events, scores, and money. Free includes every feature and up to 5 events per season. Pro is $4.99/month or $29.99/year.">
+  <title>Cornhole ROI — Track bags, scores, and what a season really costs</title>
+  <meta name="description" content="Cornhole ROI tracks bags, events, scores, and season money. No account, no ads, and your numbers stay on your phone. Free includes every feature for up to 5 events per season.">
   <link rel="canonical" href="https://cornholeroi.com/">
-  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#021736">
+  <meta name="color-scheme" content="light dark">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cornhole ROI">
+  <meta property="og:title" content="Cornhole ROI — Track bags, scores, and what a season really costs">
+  <meta property="og:description" content="See entry fees, travel, winnings, cash rate, and how your bags actually score. Your numbers stay on your phone.">
+  <meta property="og:url" content="https://cornholeroi.com/">
+  <meta property="og:image" content="https://cornholeroi.com/assets/og-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cornhole ROI: a wooden board, a navy bag, and three green bars.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cornhole ROI — Track bags, scores, and what a season really costs">
+  <meta name="twitter:description" content="See entry fees, travel, winnings, cash rate, and how your bags actually score. Your numbers stay on your phone.">
+  <meta name="twitter:image" content="https://cornholeroi.com/assets/og-1200x630.png">
+
+  <link rel="preload" href="/assets/fonts/Poppins-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Cornhole ROI","applicationCategory":"SportsApplication","operatingSystem":"iOS, Android","description":"Track bags, events, scores, and what a cornhole season actually costs.","url":"https://cornholeroi.com/","image":"https://cornholeroi.com/assets/icon-512.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Machine Creations"}}
+  </script>
 </head>
 <body>
-  <header>
-    <p><a href="/">Home</a><a href="/faq">FAQ</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/support">Support</a></p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/icon-192.png" width="34" height="34" alt="">Cornhole ROI</a>
+      <nav class="nav" aria-label="Main">
+        <a class="hide-s" href="#features">Features</a>
+        <a class="hide-s" href="#screens">Screenshots</a>
+        <a class="hide-s" href="#coaching">Coaching</a>
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
   </header>
-  <main>
-    <h1>Cornhole ROI</h1>
-    <p class="lede">A local ledger for competitive and casual cornhole. Published by Machine Creations.</p>
-    <section>
-      <p>The app stores bags, events, scores, and money on the phone. There is no account and no Machine Creations server. Subscriptions, when you buy one, are handled by Apple, Google, and RevenueCat.</p>
-    </section>
-    <section>
-      <h2>Plans</h2>
-      <div class="plans">
-        <article class="plan">
-          <h3>Free</h3>
-          <p class="price">No charge</p>
-          <p>Every feature is included: scoring, analytics, budgets, planner, custom categories, reports, exports, past seasons, and AI coaching. Free allows up to 5 events per season.</p>
-          <p>After you reach that limit, saved data stays available. You can still view, edit, delete, back up, and export it.</p>
-        </article>
-        <article class="plan">
-          <h3>Pro</h3>
-          <p class="price">$4.99/month or $29.99/year (USD)</p>
-          <p>Every feature, with unlimited events. Eligible users get a one-week free trial. The store shows the localized price before you confirm.</p>
-        </article>
+
+  <main id="main">
+    <div class="hero">
+      <div class="wrap">
+        <div class="hero-art">
+          <img src="/assets/icon-512.png" width="340" height="340" alt="Cornhole ROI app icon: a wooden cornhole board, a navy bag, and three green bars" fetchpriority="high">
+        </div>
+        <div>
+          <h1>Cornhole ROI</h1>
+          <span class="bar" aria-hidden="true"></span>
+          <p class="tag">Track bags, scores, and what a season really costs.</p>
+          <div class="stores">
+            <span class="store is-soon" role="img" aria-label="App Store, coming soon"><small>Coming soon</small><b>App Store</b></span>
+            <span class="store is-soon" role="img" aria-label="Google Play, coming soon"><small>Coming soon</small><b>Google Play</b></span>
+          </div>
+          <ul class="trust">
+            <li>No account needed</li>
+            <li>No ads</li>
+            <li>Data stays on your device</li>
+          </ul>
+        </div>
       </div>
-      <p>Separate Scoring and Bundle plans are no longer offered to new customers. If you already have an active subscription to any previous paid plan, you get full Pro at your current price.</p>
+    </div>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">What it does</span>
+          <h2>Your whole cornhole season, in one app.</h2>
+          <p class="lead">Cornhole ROI keeps the bags, the scores, and the money together, so you can see whether leagues and tournaments are paying off.</p>
+        </div>
+
+        <article class="feat">
+          <div>
+            <span class="eyebrow">Money &amp; ROI</span>
+            <h3>Know what a night really cost.</h3>
+            <p>Log a tournament, league night, rec game, or other event. The app adds what went out and what came in, then shows the net.</p>
+            <ul class="ticks">
+              <li>Entry fees, side pots and brackets, gas, lodging, and food on every event</li>
+              <li>Winnings, placement, field size, and whether you cashed</li>
+              <li>Event net and ROI, plus season net, ROI, and cash rate on the dashboard</li>
+              <li>Receipt photos, partners, venues, and past seasons on the phone</li>
+            </ul>
+          </div>
+          <div class="shots">
+            <div class="phone"><img src="/assets/shots/02-event-540.webp" width="540" height="1170" alt="Event detail showing event net, ROI, entry, travel, and winnings"></div>
+            <div class="phone"><img src="/assets/shots/01-home-540.webp" width="540" height="1170" alt="Season dashboard showing net, ROI, and cash rate"></div>
+          </div>
+        </article>
+
+        <article class="feat flip">
+          <div>
+            <span class="eyebrow">Scoring</span>
+            <h3>Score every bag as you play.</h3>
+            <p>Mark each bag as an airmail, a slide-in, on the board, or off. The scorecard keeps only the point difference, the way a cornhole game is scored.</p>
+            <ul class="ticks">
+              <li>Live games to 21, with optional win by 2, plus rec games to 11 or 15</li>
+              <li>Final-score entry when you only have the ending number</li>
+              <li>PPR, DPR, 4-baggers, bag rates, and win rate as you play</li>
+              <li>Filter scoring stats by season, bag set, partner, and venue</li>
+            </ul>
+          </div>
+          <div class="shots">
+            <div class="phone"><img src="/assets/shots/03-scorecard-540.webp" width="540" height="1170" alt="Live cornhole scorecard mid-game"></div>
+            <div class="phone"><img src="/assets/shots/04-scoring-540.webp" width="540" height="1170" alt="Scoring stats with PPR, bag rates, and board conditions"></div>
+          </div>
+        </article>
+
+        <article class="feat">
+          <div>
+            <span class="eyebrow">Bags &amp; gear</span>
+            <h3>Keep the arsenal straight.</h3>
+            <p>Track ACL-stamped and casual sets, plus boards and other gear, with what you paid and how a set is holding up.</p>
+            <ul class="ticks">
+              <li>Slick side, sticky side, fill, weight, cost, and when a set is retired</li>
+              <li>Wash and break-in logs for a bag set</li>
+              <li>Partners for doubles and the venues you play</li>
+              <li>Equipment and practice spend shown beside the season, outside ROI</li>
+            </ul>
+          </div>
+          <div class="gear-shot">
+            <div class="phone"><img src="/assets/shots/05-bags-crop-540.webp" width="540" height="569" alt="Bag set detail with resin, cost, games, and care logs"></div>
+            <div class="callouts">
+              <div class="callout"><b>Sides and fill</b><span>Slick side, sticky side, fill, and weight</span></div>
+              <div class="callout"><b>What you paid</b><span>Cost stays with the set</span></div>
+              <div class="callout"><b>Care logs</b><span>Wash and break-in, then retire a set when it is done</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="feat flip">
+          <div>
+            <span class="eyebrow">Analytics</span>
+            <h3>See where the season is going.</h3>
+            <p>Look at the money and the scores across a season, a month, a year, or a custom range.</p>
+            <ul class="ticks">
+              <li>ROI by month and by season, and spend by category</li>
+              <li>Net by event type and venue, and cash rate over time</li>
+              <li>PPR and DPR by bag set and partner</li>
+              <li>Budgets, custom categories, and a break-even view of the season</li>
+            </ul>
+          </div>
+          <div class="shots">
+            <div class="phone"><img src="/assets/shots/06-analytics-540.webp" width="540" height="1170" alt="Analytics with net, ROI, cash rate, and profit trend"></div>
+          </div>
+        </article>
+
+        <div class="mini">
+          <div class="card">
+            <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></div>
+            <h3>Planner</h3>
+            <p>Sketch upcoming events before they happen. Planned events stay out of budgets and exports until you log what actually happened.</p>
+          </div>
+          <div class="card">
+            <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+            <h3>Reports &amp; backup</h3>
+            <p>Export CSV or PDF reports, and save a backup file wherever you keep it. The file goes only where you send it.</p>
+          </div>
+        </div>
+      </div>
     </section>
-    <section>
-      <p>Read the <a href="/faq">FAQ</a>, the <a href="/privacy">privacy policy</a>, the <a href="/terms">terms of use</a>, or <a href="/support">contact support</a>.</p>
+
+    <section id="coaching" class="alt">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">AI Coaching Report</span>
+          <h2>Get an AI coach’s read on your game.</h2>
+          <p class="lead">Build a coaching report from your bags and scoring, then share it with the AI chat you already use. You choose whether the file leaves your phone.</p>
+        </div>
+        <div class="coach">
+          <ol class="steps">
+            <li>
+              <span class="step-num" aria-hidden="true">1</span>
+              <div>
+                <h3>Build the report</h3>
+                <p>The app writes a PDF from your player profile, bags, and scoring, with instructions for an AI chat to coach cornhole.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">2</span>
+              <div>
+                <h3>Share it yourself</h3>
+                <p>Send the PDF to an AI chat of your choice. The app does not connect to a chat and sends nothing on its own.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">3</span>
+              <div>
+                <h3>Ask for a read on your game</h3>
+                <p>Use the report to ask what to practice next. Partner names, opponent names, and notes stay out. Money is off unless you turn it on.</p>
+              </div>
+            </li>
+          </ol>
+          <aside class="report-card" aria-label="Example coaching report">
+            <p class="example-label">Example report</p>
+            <h3>Cornhole coaching brief</h3>
+            <dl>
+              <div><dt>Profile</dt><dd>Player type, style, and release</dd></div>
+              <div><dt>Bags</dt><dd>Sets in the arsenal, with care notes</dd></div>
+              <div><dt>Scoring</dt><dd>PPR, bag rates, and recent games</dd></div>
+            </dl>
+            <p class="report-prompt">Sample prompt: review this report and suggest one practice focus for the next session.</p>
+            <p class="report-foot">Example layout only. Free includes the report, with the same 5-event season limit as the rest of the app.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="dark">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">Screenshots</span>
+          <h2>A look inside.</h2>
+          <p class="lead">Real screens from the app, shown with sample data.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="gal-wrap">
+          <div class="gal" id="gal" tabindex="0" aria-label="App screenshots, scroll sideways">
+            <figure><div class="phone"><img src="/assets/shots/01-home-540.webp" width="540" height="1170" alt="Season dashboard"></div><figcaption><b>Dashboard</b>Season net, ROI, and cash rate</figcaption></figure>
+            <figure><div class="phone"><img src="/assets/shots/02-event-540.webp" width="540" height="1170" alt="Event detail"></div><figcaption><b>Event</b>Money in and out for one event</figcaption></figure>
+            <figure><div class="phone"><img src="/assets/shots/03-scorecard-540.webp" width="540" height="1170" alt="Live scorecard"></div><figcaption><b>Scorecard</b>Bag by bag, with the point difference</figcaption></figure>
+            <figure><div class="phone"><img src="/assets/shots/04-scoring-540.webp" width="540" height="1170" alt="Scoring stats"></div><figcaption><b>Scoring</b>PPR, bag rates, and board notes</figcaption></figure>
+            <figure><div class="phone"><img src="/assets/shots/05-bags-540.webp" width="540" height="1170" alt="Bag set"></div><figcaption><b>Bags</b>A set, its cost, and care logs</figcaption></figure>
+            <figure><div class="phone"><img src="/assets/shots/06-analytics-540.webp" width="540" height="1170" alt="Analytics"></div><figcaption><b>Analytics</b>Season trend, ROI, and cash rate</figcaption></figure>
+          </div>
+          <div class="arrows">
+            <button type="button" id="prev" aria-label="Previous screenshots">&larr;</button>
+            <button type="button" id="next" aria-label="Next screenshots">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="plans">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">Plans</span>
+          <h2>Free to start. Pro when you want more events.</h2>
+          <p class="lead">Every feature is included on Free. The only Free limit is 5 events per season.</p>
+        </div>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="price">$0 <span>No charge</span></p>
+            <p class="for">Every feature, for up to 5 events per season.</p>
+            <ul class="ticks">
+              <li>Scoring, analytics, budgets, planner, custom categories, reports, and exports</li>
+              <li>Past seasons, bags, partners, venues, and backup</li>
+              <li>AI Coaching Report</li>
+              <li>After the free limit, saved data stays available to view, edit, delete, back up, and export</li>
+            </ul>
+          </div>
+          <div class="plan best">
+            <h3>Pro</h3>
+            <p class="price">$4.99 <span>per month</span></p>
+            <p class="price-alt">or <b>$29.99</b> per year <span class="save">Save 50%</span></p>
+            <p class="for">Every feature, with unlimited events.</p>
+            <ul class="ticks">
+              <li>Unlimited events in a season</li>
+              <li>The same features as Free</li>
+              <li>One-week free trial for eligible users</li>
+              <li>The store shows the localized price before you confirm</li>
+            </ul>
+          </div>
+        </div>
+        <p class="fine">US prices are shown. Local prices vary by country. The current price is shown in the App Store or Google Play before you buy. Eligible users get a one-week free trial. Subscriptions renew automatically until you cancel in your store account. See the <a href="/terms">Terms</a> for details.</p>
+      </div>
+    </section>
+
+    <section id="privacy" class="dark">
+      <div class="wrap priv">
+        <div>
+          <span class="eyebrow">Privacy</span>
+          <h2>Your numbers stay on the phone.</h2>
+          <p class="lead">Cornhole ROI keeps events, money, bags, and scores on your device. There is no account to create, no ads, and nothing is stored on a Cornhole ROI server.</p>
+          <a class="btn" href="/privacy">Read the privacy policy</a>
+        </div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Data stays on your device, not on a Cornhole ROI server</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M3 3l18 18"/></svg><span>No account or sign-up</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><path d="M3 3l18 18"/></svg><span>No ads and no tracking SDK</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="alt">
+      <div class="wrap">
+        <div class="head">
+          <span class="eyebrow">FAQ</span>
+          <h2>Plans, privacy, and the free limit.</h2>
+          <p class="lead">Short answers for players. The full FAQ covers restore, trials, and what stays available after the cap.</p>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>What does Free include?</summary>
+            <p>Free includes every feature: scoring, analytics, budgets, planner, custom categories, reports, exports, past seasons, and AI coaching. The only Free limit is 5 events per season.</p>
+          </details>
+          <details>
+            <summary>What happens after 5 events in a season?</summary>
+            <p>You cannot add another counted event in that season unless you upgrade to Pro. Saved data stays on the phone. You can still view, edit, delete, back up, and export it. The allowance resets with the next season.</p>
+          </details>
+          <details>
+            <summary>How much is Pro?</summary>
+            <p>Pro is $4.99 per month or $29.99 per year, in USD. Pro includes every feature and unlimited events. Eligible users get a one-week free trial. Apple or Google shows the localized store price before you confirm.</p>
+          </details>
+          <details>
+            <summary>Does the app need an account?</summary>
+            <p>No. There is no account, and your events, money, bags, and scores stay on the phone. A backup file is created only when you export one.</p>
+          </details>
+          <details>
+            <summary>How does the AI Coaching Report work?</summary>
+            <p>The app builds a PDF of your profile, bags, and scoring, with instructions for an AI chat to act as a cornhole coach. You share that PDF with an AI chat of your choice. The app sends nothing itself.</p>
+          </details>
+          <details>
+            <summary>When can I download the app?</summary>
+            <p>Cornhole ROI is coming soon on the App Store and Google Play. This site will link to the store listings when they are live.</p>
+          </details>
+        </div>
+        <p class="faq-more"><a href="/faq">Read the full FAQ</a> · <a href="/support">Contact support</a></p>
+      </div>
     </section>
   </main>
-  <footer>
-    <p>Machine Creations · <a href="mailto:support@cornholeroi.com">support@cornholeroi.com</a></p>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="/"><img src="/assets/icon-192.png" width="34" height="34" alt="">Cornhole ROI</a>
+        <p style="margin-top:12px;max-width:36ch">Track bags, scores, and what a season really costs.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="/faq">FAQ</a>
+        <a href="/support">Support</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="mailto:support@cornholeroi.com">support@cornholeroi.com</a>
+      </nav>
+      <small>&copy; 2026 Machine Creations. Cornhole ROI is not affiliated with Apple, Google, or any cornhole organization.</small>
+    </div>
   </footer>
+
+  <script>
+  (function(){
+    var g=document.getElementById('gal');
+    function go(d){g.scrollBy({left:d*(g.clientWidth*0.7),behavior:'smooth'})}
+    var p=document.getElementById('prev'),n=document.getElementById('next');
+    if(g&&p&&n){p.addEventListener('click',function(){go(-1)});n.addEventListener('click',function(){go(1)})}
+  })();
+  </script>
 </body>
 </html>
